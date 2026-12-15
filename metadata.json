@@ -1,0 +1,6 @@
+{
+  "name": "BIO-PEP",
+  "description": "BIO-PEP — Science. Wellness. Innovation. Modern scientific-inspired e-commerce platform with transparent product details, regulatory safeguards, and full store administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
